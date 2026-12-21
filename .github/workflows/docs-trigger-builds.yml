@@ -13,6 +13,7 @@ on:
   push:
     branches:
     - 'dev'
+    - '1.15'
   workflow_dispatch:
 
 jobs:
