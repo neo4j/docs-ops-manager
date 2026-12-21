@@ -9,6 +9,7 @@ on:
   pull_request:
     branches:
       - dev
+      - '1.15'
     types:
       - closed
 
